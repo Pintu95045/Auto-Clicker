@@ -6,3 +6,4 @@ npx playwright install chromium
 
 Run:
 npm start
+# Auto-Clicker
