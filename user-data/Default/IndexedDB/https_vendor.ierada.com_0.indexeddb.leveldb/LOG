@@ -1,0 +1,10 @@
+2026/07/15-00:46:13.302 bc9b3 Creating DB /Users/pintugiri/Downloads/auto-clicker/user-data/Default/IndexedDB/https_vendor.ierada.com_0.indexeddb.leveldb since it was missing.
+2026/07/15-00:46:13.349 bc9b3 Reusing MANIFEST /Users/pintugiri/Downloads/auto-clicker/user-data/Default/IndexedDB/https_vendor.ierada.com_0.indexeddb.leveldb/MANIFEST-000001
+2026/07/15-00:46:13.846 bc9b0 Level-0 table #5: started
+2026/07/15-00:46:13.857 bc9b0 Level-0 table #5: 772 bytes OK
+2026/07/15-00:46:13.882 bc9b0 Delete type=0 #3
+2026/07/15-00:46:13.883 bc9b0 Manual compaction at level-0 from '\x00\x01\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00\x02\x00\x00\x00' @ 0 : 0; will stop at (end)
+2026/07/15-00:46:30.953 bc9b0 Level-0 table #7: started
+2026/07/15-00:46:30.970 bc9b0 Level-0 table #7: 1600 bytes OK
+2026/07/15-00:46:31.000 bc9b0 Delete type=0 #4
+2026/07/15-00:46:31.000 bc9b0 Manual compaction at level-0 from '\x00\x03\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00\x04\x00\x00\x00' @ 0 : 0; will stop at (end)

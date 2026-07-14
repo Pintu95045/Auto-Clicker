@@ -1,0 +1,2 @@
+const {chromium}=require('playwright');const {log}=require('./logger');
+exports.launchBrowser=async(c)=>{const ctx=await chromium.launchPersistentContext('./user-data',{headless:c.browser.headless});const page=await ctx.newPage();log('Browser launched');return {context:ctx,page};};

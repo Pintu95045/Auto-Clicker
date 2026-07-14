@@ -1,0 +1,1 @@
+exports.retry=async(fn,a,d)=>{for(let i=0;i<a;i++){try{return await fn()}catch(e){if(i===a-1)throw e;await new Promise(r=>setTimeout(r,d));}}};
