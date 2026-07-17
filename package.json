@@ -1,7 +1,19 @@
 {
-  "name":"auto-clicker",
-  "version":"1.0.0",
-  "main":"index.js",
-  "scripts":{"start":"node index.js"},
-  "dependencies":{"playwright":"^1.55.0"}
+  "name": "auto-clicker",
+  "version": "1.0.0",
+  "description": "Production-grade Playwright automation with visual workflow builder",
+  "main": "index.js",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "start": "node index.js",
+    "ui": "node server/index.js",
+    "start:headless": "AC_HEADLESS=true node index.js",
+    "start:debug": "AC_LOG_LEVEL=debug node index.js"
+  },
+  "dependencies": {
+    "express": "^4.22.2",
+    "playwright": "^1.55.0"
+  }
 }

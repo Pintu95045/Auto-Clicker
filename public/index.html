@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Auto-Clicker Builder</title>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <div class="app">
+    <header class="header">
+      <div>
+        <h1>Auto-Clicker Builder</h1>
+        <p class="subtitle">Define your target URL, phone numbers, and automation steps</p>
+      </div>
+      <div class="header-actions">
+        <button type="button" id="loadTemplateBtn" class="btn btn-secondary">Load OTP Template</button>
+        <button type="button" id="runBtn" class="btn btn-primary">Start Run</button>
+        <button type="button" id="stopBtn" class="btn btn-danger" disabled>Stop</button>
+      </div>
+    </header>
+
+    <main class="layout">
+      <section class="panel">
+        <h2>Workflow Setup</h2>
+
+        <label class="field">
+          <span>Target URL</span>
+          <input type="url" id="targetUrl" placeholder="https://example.com/page" required />
+        </label>
+
+        <label class="field">
+          <span>Phone Numbers <small>(one per line or comma-separated)</small></span>
+          <textarea id="phones" rows="3" placeholder="9068534102&#10;9876543210"></textarea>
+        </label>
+
+        <label class="field checkbox-field">
+          <input type="checkbox" id="headless" />
+          <span>Run browser in headless mode</span>
+        </label>
+
+        <div class="steps-header">
+          <h2>Automation Steps</h2>
+          <div class="step-add-group">
+            <select id="stepTypeSelect">
+              <option value="navigate">Navigate</option>
+              <option value="click">Click</option>
+              <option value="fill">Fill Field</option>
+              <option value="wait">Wait</option>
+              <option value="repeat">Repeat (OTP loop)</option>
+            </select>
+            <button type="button" id="addStepBtn" class="btn btn-secondary">+ Add Step</button>
+          </div>
+        </div>
+
+        <div id="stepsList" class="steps-list"></div>
+      </section>
+
+      <section class="panel log-panel">
+        <div class="log-header">
+          <h2>Live Logs</h2>
+          <span id="statusBadge" class="badge badge-idle">Idle</span>
+        </div>
+        <div id="logOutput" class="log-output"></div>
+        <div id="runSummary" class="run-summary hidden"></div>
+      </section>
+    </main>
+  </div>
+
+  <script src="/app.js"></script>
+</body>
+</html>
