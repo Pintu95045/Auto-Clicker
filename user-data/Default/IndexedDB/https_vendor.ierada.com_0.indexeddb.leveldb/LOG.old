@@ -1,0 +1,13 @@
+2026/07/17-20:50:11.511 125c8f Reusing MANIFEST /Users/pintugiri/Downloads/auto-clicker/user-data/Default/IndexedDB/https_vendor.ierada.com_0.indexeddb.leveldb/MANIFEST-000001
+2026/07/17-20:50:11.512 125c8f Recovering log #6
+2026/07/17-20:50:11.513 125c8f Reusing old log /Users/pintugiri/Downloads/auto-clicker/user-data/Default/IndexedDB/https_vendor.ierada.com_0.indexeddb.leveldb/000006.log 
+2026/07/17-20:50:11.780 125c91 Level-0 table #10: started
+2026/07/17-20:50:11.793 125c91 Level-0 table #10: 658 bytes OK
+2026/07/17-20:50:11.829 125c91 Delete type=0 #6
+2026/07/17-20:50:11.833 125c91 Manual compaction at level-0 from '\x00\x04\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00\x05\x00\x00\x00' @ 0 : 0; will stop at '\x00\x04\x00\x00\x05' @ 97 : 1
+2026/07/17-20:50:11.833 125c91 Compacting 1@0 + 1@1 files
+2026/07/17-20:50:11.848 125c91 Generated table #11@0: 39 keys, 1212 bytes
+2026/07/17-20:50:11.848 125c91 Compacted 1@0 + 1@1 files => 1212 bytes
+2026/07/17-20:50:11.885 125c91 compacted to: files[ 0 1 1 0 0 0 0 ]
+2026/07/17-20:50:11.887 125c91 Delete type=2 #10
+2026/07/17-20:50:11.887 125c8e Manual compaction at level-0 from '\x00\x04\x00\x00\x05' @ 97 : 1 .. '\x00\x05\x00\x00\x00' @ 0 : 0; will stop at (end)

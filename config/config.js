@@ -1,5 +1,5 @@
 module.exports={
-url:'https://vendor.ierada.com/login',
+url:'https://internal-testing.ierada.com/become-a-seller',
 phones:['9068534102'],
 maxRetriesPerNumber:5,
 selectors:{

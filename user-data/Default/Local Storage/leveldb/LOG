@@ -1,2 +1,3 @@
-2026/07/15-00:46:07.340 bca0d Creating DB /Users/pintugiri/Downloads/auto-clicker/user-data/Default/Local Storage/leveldb since it was missing.
-2026/07/15-00:46:07.412 bca0d Reusing MANIFEST /Users/pintugiri/Downloads/auto-clicker/user-data/Default/Local Storage/leveldb/MANIFEST-000001
+2026/07/17-20:58:05.886 128688 Reusing MANIFEST /Users/pintugiri/Downloads/auto-clicker/user-data/Default/Local Storage/leveldb/MANIFEST-000001
+2026/07/17-20:58:05.904 128688 Recovering log #3
+2026/07/17-20:58:05.907 128688 Reusing old log /Users/pintugiri/Downloads/auto-clicker/user-data/Default/Local Storage/leveldb/000003.log 

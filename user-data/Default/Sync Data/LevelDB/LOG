@@ -1,2 +1,3 @@
-2026/07/15-00:46:06.928 bc9b1 Creating DB /Users/pintugiri/Downloads/auto-clicker/user-data/Default/Sync Data/LevelDB since it was missing.
-2026/07/15-00:46:06.994 bc9b1 Reusing MANIFEST /Users/pintugiri/Downloads/auto-clicker/user-data/Default/Sync Data/LevelDB/MANIFEST-000001
+2026/07/17-20:58:05.610 128641 Reusing MANIFEST /Users/pintugiri/Downloads/auto-clicker/user-data/Default/Sync Data/LevelDB/MANIFEST-000001
+2026/07/17-20:58:05.643 128641 Recovering log #3
+2026/07/17-20:58:05.646 128641 Reusing old log /Users/pintugiri/Downloads/auto-clicker/user-data/Default/Sync Data/LevelDB/000003.log 

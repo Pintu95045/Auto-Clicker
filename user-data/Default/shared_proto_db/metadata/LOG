@@ -1,2 +1,3 @@
-2026/07/15-00:46:08.538 bc9c1 Creating DB /Users/pintugiri/Downloads/auto-clicker/user-data/Default/shared_proto_db/metadata since it was missing.
-2026/07/15-00:46:08.615 bc9c1 Reusing MANIFEST /Users/pintugiri/Downloads/auto-clicker/user-data/Default/shared_proto_db/metadata/MANIFEST-000001
+2026/07/17-20:58:07.529 128632 Reusing MANIFEST /Users/pintugiri/Downloads/auto-clicker/user-data/Default/shared_proto_db/metadata/MANIFEST-000001
+2026/07/17-20:58:07.530 128632 Recovering log #3
+2026/07/17-20:58:07.532 128632 Reusing old log /Users/pintugiri/Downloads/auto-clicker/user-data/Default/shared_proto_db/metadata/000003.log 
